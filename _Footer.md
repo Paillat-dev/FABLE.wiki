@@ -1,5 +1,5 @@
 ---
-(c) 2023 Paillat dev, All Rights Reserved. 
+© 2023 Paillat dev, All Rights Reserved. 
 
 [Licensed under GNU GENERAL PUBLIC LICENSE Version 3, with an additional Commons Clause](./LICENSE.md)
 
