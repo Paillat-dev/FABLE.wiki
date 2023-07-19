@@ -1,6 +1,6 @@
 # FABLE Wiki
 
-- [Home](./home.md)
+- [Home](.)
 - [Introduction](./1-Introduction.md)
 - [Getting Started](./2-Getting-Started.md)
 - [Running the Program](./3-Running-the-Program.md)
